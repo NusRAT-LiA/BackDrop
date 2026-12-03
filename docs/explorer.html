@@ -207,7 +207,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
         <option value="cost">The lens hazard costs something</option>
       </select></label>
       <label class="field"><span id="f-mode-l">Mode fired in the compound</span><select id="f-mode"></select></label>
-      <div class="field" title="AppWorld's difficulty for the task">Difficulty<div class="chips" id="f-diff"></div></div>
+      <div class="field" title="Task difficulty">Difficulty<div class="chips" id="f-diff"></div></div>
       <label class="field">Search<input id="f-q" type="search" placeholder="id or instruction" autocomplete="off"></label>
       <label class="field">Sort<select id="f-sort">
         <option value="lens">Lens order</option>
@@ -255,7 +255,7 @@ const MODES = [
 ];
 const PAGE = 100;
 const LEVEL = {1: 'Easy', 2: 'Medium', 3: 'Hard'};
-const LEVEL_NOTE = "AppWorld's difficulty for the task";
+const LEVEL_NOTE = "task difficulty";
 const fmt = v => v.toFixed(1);
 
 function cell(f, w, m) {
