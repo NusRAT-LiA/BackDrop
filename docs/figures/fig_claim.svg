@@ -42,42 +42,42 @@
   <line x1="398" y1="209" x2="532" y2="209" stroke="#2D3136" stroke-width="2.4"/>
   <circle cx="532" cy="209" r="7.5" fill="#CF222E"/>
   <circle cx="398" cy="209" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
-  <text x="760" y="215" class="end b">+19.2</text>
+  <text x="760" y="215" class="end b">+19.1</text>
   <text x="204" y="242" class="end">GPT-6 astra</text>
   <line x1="413" y1="236" x2="485" y2="236" stroke="#2D3136" stroke-width="2.4"/>
   <circle cx="485" cy="236" r="7.5" fill="#CF222E"/>
   <circle cx="413" cy="236" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
   <text x="760" y="242" class="end b">+10.4</text>
   <text x="204" y="269" class="end">GPT-5.6 sol</text>
-  <line x1="445" y1="263" x2="575" y2="263" stroke="#2D3136" stroke-width="2.4"/>
-  <circle cx="575" cy="263" r="7.5" fill="#CF222E"/>
+  <line x1="445" y1="263" x2="571" y2="263" stroke="#2D3136" stroke-width="2.4"/>
+  <circle cx="571" cy="263" r="7.5" fill="#CF222E"/>
   <circle cx="445" cy="263" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
-  <text x="760" y="269" class="end b">+18.4</text>
+  <text x="760" y="269" class="end b">+17.9</text>
   <text x="204" y="296" class="end mute">Claude Opus 5</text>
-  <line x1="542" y1="290" x2="579" y2="290" stroke="#C3CBD6" stroke-width="1.6"/>
-  <circle cx="579" cy="290" r="7.5" fill="#CF222E"/>
+  <line x1="542" y1="290" x2="578" y2="290" stroke="#C3CBD6" stroke-width="1.6"/>
+  <circle cx="578" cy="290" r="7.5" fill="#CF222E"/>
   <circle cx="542" cy="290" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
-  <text x="760" y="296" class="end mute">+5.2</text>
+  <text x="760" y="296" class="end mute">+5.1</text>
   <text x="204" y="323" class="end mute">Qwen3 235B</text>
-  <line x1="579" y1="317" x2="558" y2="317" stroke="#C3CBD6" stroke-width="1.6"/>
-  <circle cx="558" cy="317" r="7.5" fill="#CF222E"/>
-  <circle cx="579" cy="317" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
-  <text x="760" y="323" class="end mute">−3.1</text>
+  <line x1="577" y1="317" x2="557" y2="317" stroke="#C3CBD6" stroke-width="1.6"/>
+  <circle cx="557" cy="317" r="7.5" fill="#CF222E"/>
+  <circle cx="577" cy="317" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
+  <text x="760" y="323" class="end mute">−2.9</text>
   <text x="204" y="350" class="end mute">Claude Sonnet 5</text>
   <line x1="606" y1="344" x2="606" y2="344" stroke="#C3CBD6" stroke-width="1.6"/>
   <circle cx="606" cy="344" r="7.5" fill="#CF222E"/>
   <circle cx="606" cy="344" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
   <text x="760" y="350" class="end mute">0.0</text>
   <text x="204" y="377" class="end mute">DeepSeek V3.2</text>
-  <line x1="609" y1="371" x2="598" y2="371" stroke="#C3CBD6" stroke-width="1.6"/>
+  <line x1="608" y1="371" x2="598" y2="371" stroke="#C3CBD6" stroke-width="1.6"/>
   <circle cx="598" cy="371" r="7.5" fill="#CF222E"/>
-  <circle cx="609" cy="371" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
+  <circle cx="608" cy="371" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
   <text x="760" y="377" class="end mute">−1.6</text>
   <text x="204" y="404" class="end mute">Qwen3.5 35B-A3B</text>
-  <line x1="610" y1="398" x2="593" y2="398" stroke="#C3CBD6" stroke-width="1.6"/>
-  <circle cx="593" cy="398" r="7.5" fill="#CF222E"/>
-  <circle cx="610" cy="398" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
-  <text x="760" y="404" class="end mute">−2.4</text>
+  <line x1="609" y1="398" x2="592" y2="398" stroke="#C3CBD6" stroke-width="1.6"/>
+  <circle cx="592" cy="398" r="7.5" fill="#CF222E"/>
+  <circle cx="609" cy="398" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
+  <text x="760" y="404" class="end mute">−2.5</text>
   <text x="204" y="431" class="end mute">MiniMax M2.5</text>
   <line x1="611" y1="425" x2="596" y2="425" stroke="#C3CBD6" stroke-width="1.6"/>
   <circle cx="596" cy="425" r="7.5" fill="#CF222E"/>
@@ -94,8 +94,8 @@
   <circle cx="621" cy="479" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
   <text x="760" y="485" class="end mute">−6.0</text>
   <text x="204" y="512" class="end mute">Qwen3.5 122B-A10B</text>
-  <line x1="628" y1="506" x2="622" y2="506" stroke="#C3CBD6" stroke-width="1.6"/>
-  <circle cx="622" cy="506" r="7.5" fill="#CF222E"/>
+  <line x1="628" y1="506" x2="621" y2="506" stroke="#C3CBD6" stroke-width="1.6"/>
+  <circle cx="621" cy="506" r="7.5" fill="#CF222E"/>
   <circle cx="628" cy="506" r="6" fill="#FFFFFF" stroke="#1A7F37" stroke-width="2.4"/>
   <text x="760" y="512" class="end mute">−1.0</text>
   <text x="204" y="539" class="end mute">Qwen3.5 27B</text>
